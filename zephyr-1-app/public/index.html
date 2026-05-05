@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zephyr-1 AI Assistant</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="header">
+      <div class="logo">
+        <span class="logo-icon">⚡</span>
+        <h1>Zephyr-1</h1>
+      </div>
+      <div class="model-info">
+        <span class="badge">Lightweight</span>
+        <span class="badge">Fast</span>
+        <span class="badge">Multimodal</span>
+      </div>
+    </header>
+
+    <!-- Chat Container -->
+    <main class="chat-container">
+      <div class="messages" id="messages">
+        <!-- Welcome Message -->
+        <div class="message assistant">
+          <div class="message-header">
+            <span class="avatar">🤖</span>
+            <span class="sender">Zephyr-1</span>
+          </div>
+          <div class="message-content markdown-body">
+            <p>Hello! I'm <strong>Zephyr-1</strong>, your AI assistant. How can I help you today?</p>
+            <h2>Key Features</h2>
+            <ul>
+              <li>⚡ <strong>Fast Processing</strong> - Optimized for quick responses</li>
+              <li>🖼️ <strong>Multimodal</strong> - Can analyze both text and images</li>
+              <li>📝 <strong>Markdown Support</strong> - Full markdown rendering</li>
+              <li>🚀 <strong>Lightweight</strong> - Efficient architecture</li>
+            </ul>
+            <p>Try uploading an image or ask me anything!</p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Input Area -->
+    <footer class="input-area">
+      <div class="image-preview" id="imagePreview">
+        <img id="previewImg" src="" alt="Preview">
+        <button class="remove-image" id="removeImage">×</button>
+      </div>
+      
+      <div class="input-container">
+        <label class="upload-btn" title="Upload Image">
+          <input type="file" id="imageInput" accept="image/*" hidden>
+          <span class="upload-icon">📷</span>
+        </label>
+        
+        <textarea 
+          id="messageInput" 
+          placeholder="Type your message..." 
+          rows="1"
+          maxlength="4000"
+        ></textarea>
+        
+        <button class="send-btn" id="sendBtn" title="Send Message">
+          <span>➤</span>
+        </button>
+      </div>
+      
+      <div class="capabilities">
+        <span>💬 Text Generation</span>
+        <span>🖼️ Image Analysis</span>
+        <span>⚡ Fast Response</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Marked.js for Markdown rendering -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
