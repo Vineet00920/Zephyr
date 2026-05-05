@@ -1,0 +1,19 @@
+{
+  "name": "zephyr-1-app",
+  "version": "1.0.0",
+  "description": "Zephyr-1 AI Assistant - Lightweight, Fast, Multimodal Chatbot",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["ai", "chatbot", "zephyr", "multimodal"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "marked": "^18.0.3",
+    "multer": "^2.1.1"
+  }
+}
